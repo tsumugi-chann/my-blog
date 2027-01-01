@@ -1,0 +1,19 @@
+- class_name: 🎀 友情链接
+  class_desc: 在互联网角落相遇的有趣小伙伴们 ✨
+  link_list:
+    - name: Hexo
+      link: https://hexo.io/zh-cn/
+      avatar: https://d33wubrfki0l68.cloudfront.net/6657ba50e702d84afb32fe846bed54fba1a77add/827ae/logo.svg
+      descr: 快速、简洁且高效的博客框架
+    - name: Butterfly 主题文档
+      link: https://butterfly.js.org/
+      avatar: /img/avatar.jpg
+      descr: 简洁美观的 Hexo 卡片式主题官方文档
+
+- class_name: 🌸 我的常用站点 / 项目
+  class_desc: 顺便展示一下自己喜欢的地方和作品
+  link_list:
+    - name: 我的 GitHub
+      link: https://github.com/your-username
+      avatar: /img/avatar.jpg
+      descr: 代码仓库与折腾记录

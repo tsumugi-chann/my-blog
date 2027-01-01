@@ -1,0 +1,275 @@
+# =====================================================
+# Hexo Butterfly 主题配置文件（二次元可爱简洁风预设）
+# 官方中文文档: https://butterfly.js.org/
+# =====================================================
+
+# 顶部导航栏
+nav:
+  logo: /img/avatar.jpg
+  display_title: true
+  display_post_title: true
+  fixed: true
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  分类: /categories/ || fas fa-folder-open
+  标签: /tags/ || fas fa-tags
+  友链: /friends/ || fas fa-link
+  关于: /about/ || fas fa-heart
+
+# 代码块样式
+code_blocks:
+  theme: pale night
+  macStyle: true
+  height_limit: false
+  word_wrap: false
+  copy: true
+  language: true
+  shrink: false
+  fullpage: false
+
+# 个人名片社交图标（格式：FontAwesome图标: 链接 || 名称 || 颜色）
+social:
+  fab fa-github: https://github.com/your-username || GitHub || '#ff7aa2'
+  fab fa-bilibili: https://space.bilibili.com/ || Bilibili || '#74c0fc'
+  fas fa-envelope: mailto:hello@example.com || Email || '#b197fc'
+
+# 头像与背景图（已内置二次元插画，替换 source/img/ 下对应图片即可）
+favicon: /img/avatar.jpg
+
+avatar:
+  img: /img/avatar.jpg
+  effect: false
+
+disable_top_img: false
+default_top_img: /img/banner.jpg
+index_img: /img/banner.jpg
+archive_img: /img/banner.jpg
+tag_img: /img/banner.jpg
+category_img: /img/banner.jpg
+footer_img: false
+
+# 全局自适应全屏二次元壁纸（直接填图片路径，Butterfly 会自动包裹 url()）
+background: /img/banner.jpg
+
+# 文章默认封面
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  default_cover:
+    - /img/banner.jpg
+
+error_404:
+  enable: true
+  subtitle: '哎呀，页面走丢了 (｡•́︿•̀｡)'
+  background: /img/banner.jpg
+
+# 首页横幅高度与打字机副标题（留空即 100vh 自适应全屏）
+index_top_img_height:
+index_site_info_top:
+
+subtitle:
+  enable: true
+  effect: true
+  source: false
+  sub:
+    - '喵好！这里是小纸房子的小小家~'
+    - '是一只环游世界的小猫猫~ 喜欢有趣和可爱的东西！'
+    - '希望能和大家成为朋友喵！'
+
+# 首页文章卡片布局（3：封面左右交替，简洁耐看）
+index_layout: 3
+
+index_post_content:
+  method: 2
+  length: 140
+
+post_meta:
+  page:
+    date_type: created
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+  post:
+    position: left
+    date_type: both
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+
+# 文章目录与版权声明
+toc:
+  post: true
+  page: false
+  number: false
+  expand: false
+  style_simple: true
+  scroll_percent: true
+
+post_copyright:
+  enable: true
+  decode: false
+  author_href:
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+related_post:
+  enable: true
+  limit: 4
+  date_type: created
+
+post_pagination: 1
+
+# 页脚
+footer:
+  owner:
+    enable: true
+    since: 2027
+  copyright:
+    enable: true
+    version: false
+  custom_text: ''
+
+# 侧边栏（个人主页名片 + 简洁实用卡片）
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  display:
+    archive: true
+    tag: true
+    category: true
+  card_author:
+    enable: true
+    description: 'Just a flowing cat'
+    button:
+      enable: true
+      icon: fab fa-github
+      text: Follow Me
+      link: https://github.com/your-username
+  card_announcement:
+    enable: false
+    content: '🌸 欢迎来到我的小窝！这里分享技术笔记、番剧感想与日常碎片，祝你今天开心～'
+  card_recent_post:
+    enable: false
+    limit: 5
+    sort: date
+  card_newest_comments:
+    enable: false
+  card_categories:
+    enable: true
+    limit: 8
+    expand: none
+  card_tags:
+    enable: true
+    limit: 30
+    color: true
+    orderby: random
+  card_archives:
+    enable: false
+  card_post_series:
+    enable: false
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    runtime_date: '1/1/2027 00:00:00'
+
+# 右下角工具栏与昼夜模式
+readmode: true
+
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: 1
+
+rightside_scroll_percent: true
+rightside_config_animation: true
+
+# 统计（默认关闭外链不蒜子，保持极速简洁；需要可改为 true）
+busuanzi:
+  site_uv: false
+  site_pv: false
+  page_pv: false
+
+# 站内本地搜索（配合 hexo-generator-searchdb 开箱即用）
+search:
+  use: local_search
+  placeholder: '搜索文章标题或关键词...'
+  local_search:
+    preload: false
+    top_n_per_article: 1
+    unescape: false
+    pagination:
+      enable: false
+      hitsPerPage: 8
+
+# 分享按钮（保持清爽，需要可改为 sharejs）
+share:
+  use:
+
+# 评论系统（可选：推荐使用免费的 Giscus，基于 GitHub Discussions）
+# 启用步骤：访问 https://giscus.app/zh-CN 获取参数，填入下方并把 comments.use 改为 Giscus
+comments:
+  use:
+  text: true
+  lazyload: true
+  count: false
+  card_post_count: false
+
+giscus:
+  repo:
+  repo_id:
+  category_id:
+  light_theme: light
+  dark_theme: dark
+
+# =====================================================
+# 二次元可爱简洁风配色与视觉微调
+# =====================================================
+theme_color:
+  enable: true
+  main: "#ff7aa2"
+  paginator: "#ff7aa2"
+  button_hover: "#74c0fc"
+  text_selection: "#ff8fab"
+  link_color: "#ff7aa2"
+  meta_color: "#8b8399"
+  hr_color: "#ffc2d4"
+  code_foreground: "#e84a7f"
+  code_background: "rgba(255, 122, 162, 0.1)"
+  toc_color: "#ff7aa2"
+  blockquote_padding_color: "#ff8fab"
+  blockquote_background_color: "#ff8fab"
+  scrollbar_color: "#ff9ebb"
+  meta_theme_color_light: "#fff9fb"
+  meta_theme_color_dark: "#151726"
+
+rounded_corners_ui: true
+
+mask:
+  header: false
+  footer: false
+
+enter_transitions: true
+display_mode: light
+
+# 轻微可爱的点击小爱心特效（不喜欢可改为 false）
+click_heart:
+  enable: false
+  mobile: false
+
+# 图片点击放大查看
+lightbox: fancybox
+
+# 注入轻量自定义 CSS（不改主题源码，随时可无痛升级 Butterfly）
+inject:
+  head:
+    - <link rel="stylesheet" href="/css/custom.css">
+  bottom:

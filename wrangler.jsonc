@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers Static Assets 配置文件
+  // 文档: https://developers.cloudflare.com/workers/static-assets/
+  "name": "l0li-moe-blog",
+  "compatibility_date": "2027-01-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
